@@ -1,4 +1,4 @@
-# Implementation of Erosion and Dilation Using OpenCV
+# Exp 9 - Implementation of Erosion and Dilation Using OpenCV
 
 ## Aim
 
